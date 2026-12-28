@@ -1,1 +1,17 @@
-
+{
+  "name": "Shiny Aura",
+  "symbol": "SHNAU",
+  "description": "More Than Currency. A Higher Frequency.",
+  "image": "https://i.ibb.co/cKLyjHBC/shnau-official-icon-512.png",
+  "external_url": "https://shinyauraclub.com",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://i.ibb.co/cKLyjHBC/shnau-official-icon-512.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
